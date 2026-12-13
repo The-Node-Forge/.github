@@ -31,6 +31,8 @@ We are a team of developers working together to forge high-quality npm packages 
 - **[redact](https://www.npmjs.com/package/@the-node-forge/redact)**: Deep-redact secrets and PII from objects and strings before they reach your logs. Catches passwords, tokens, API keys, JWTs, card numbers and more, with pino and winston adapters.
 - **[resilient-fetch](https://www.npmjs.com/package/@the-node-forge/resilient-fetch)**: A drop-in fetch with retries, exponential backoff, Retry-After support, timeouts and a per-host circuit breaker. Only retries requests that are safe to retry.
 - **[env-guard](https://www.npmjs.com/package/@the-node-forge/env-guard)**: Validate environment variables against a typed schema at startup, report every problem at once, and generate .env.example from the same schema. Includes a CLI for CI.
+- **[health-check](https://www.npmjs.com/package/@the-node-forge/health-check)**: Health, liveness and readiness endpoints for Node services, with parallel checks, timeouts, critical vs non-critical failures, and handlers for Express, Fastify, Koa and Next.js.
+- **[graceful-shutdown](https://www.npmjs.com/package/@the-node-forge/graceful-shutdown)**: Shut Node servers down without dropping requests: stop accepting connections, let in-flight requests finish, run ordered cleanup hooks with timeouts, then exit.
 
 ## 🔥 Join the Forge
 Want to join **The Node Forge**? Open an [Issue](https://github.com/The-Node-Forge/.github/issues) using the **"Please invite me to the Forge"** template. Membership requests are reviewed manually, and you'll get an invitation if yours is approved.
